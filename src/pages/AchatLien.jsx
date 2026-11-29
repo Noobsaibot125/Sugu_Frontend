@@ -4,7 +4,7 @@ import client from '../api/client';
 import { useAuth } from '../context/AuthContext';
 import Button from '../components/ui/Button';
 import logoImg from '../assets/TrouveTout_Logo.png';
-import waveIcon from '../assets/wave.png';
+import waveIcon from '../assets/Wave.png';
 import orangeIcon from '../assets/Orange.png';
 import './AchatLien.css';
 
